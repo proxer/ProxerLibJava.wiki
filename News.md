@@ -1,4 +1,4 @@
-## This page documents the News API
+## This page documents the News API.
 
 #### The `News` object
 
