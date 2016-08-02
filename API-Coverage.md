@@ -1,0 +1,48 @@
+#API Coverage#
+
+This document represents the coverage of the Proxer API.
+
+- [ ] [User](http://proxer.me/wiki/Proxer_API/v1/User)
+  - [x] Login
+  - [x] Logout
+  - [x] Userinfo
+  - [x] Get Topten
+  - [x] Get List
+  - [ ] Get Latest Comments
+- [ ] [List](http://proxer.me/wiki/Proxer_API/v1/List)
+  - [x] Entry Search
+  - [x] Get Entry List
+  - [ ] Get Tag IDs
+  - [ ] Get Tags
+- [ ] [Info](http://proxer.me/wiki/Proxer_API/v1/Info)
+  - [x] Get Entry
+  - [x] Get Names 
+  - [ ] Get Gate
+  - [ ] Get Lang
+  - [ ] Get Season
+  - [ ] Get Groups
+  - [ ] Get Publisher
+  - [ ] Get Listinfo
+  - [ ] Get Comments 
+  - [ ] Get Relations
+  - [ ] Get Entry Tags
+  - [ ] Set Userinfo
+- [ ] [Ucp](http://proxer.me/wiki/Proxer_API/v1/Ucp)
+  - [ ] Get List
+  - [ ] Get Listsum
+  - [ ] Get Topten
+  - [ ] Get History
+  - [ ] Get Votes
+  - [ ] Get Reminder
+  - [ ] Delete Reminder
+  - [ ] Delete Favorite
+  - [ ] Delete Vote
+  - [ ] Set Comment State
+  - [ ] Set Reminder
+- [ ] [Notifications](http://proxer.me/wiki/Proxer_API/v1/Notifications)
+  - [ ] Get Count
+  - [x] Get News
+  - [ ] Delete
+- [ ] [Media](http://proxer.me/wiki/Proxer_API/v1/Media)
+  - [ ] Get Random Header
+  - [ ] Get Header List
