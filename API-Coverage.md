@@ -46,3 +46,18 @@ This document represents the coverage of the Proxer API.
 - [ ] [Media](http://proxer.me/wiki/Proxer_API/v1/Media)
   - [ ] Get Random Header
   - [ ] Get Header List
+- [ ] [Messenger](http://proxer.me/wiki/Proxer_API/v1/Messenger)
+  - [x] Get Constants
+  - [ ] Get Conferences
+  - [x] Get Conference Info
+  - [ ] Get User Info
+  - [ ] Get Messages
+  - [ ] New Conference
+  - [ ] New Conference Group
+  - [ ] Set Report
+  - [ ] Set Message
+  - [ ] Set Unread
+  - [ ] Set Block
+  - [ ] Set Unblock
+  - [ ] Set Favour
+14 Set Unfavour
