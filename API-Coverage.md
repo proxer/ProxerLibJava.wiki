@@ -48,7 +48,7 @@ This document represents the coverage of the Proxer API.
   - [ ] Get Header List
 - [ ] [Messenger](http://proxer.me/wiki/Proxer_API/v1/Messenger)
   - [x] Get Constants
-  - [ ] Get Conferences
+  - [x] Get Conferences
   - [x] Get Conference Info
   - [ ] Get User Info
   - [ ] Get Messages
