@@ -60,4 +60,4 @@ This document represents the coverage of the Proxer API.
   - [ ] Set Block
   - [ ] Set Unblock
   - [ ] Set Favour
-14 Set Unfavour
+  - [ ] Set Unfavour
