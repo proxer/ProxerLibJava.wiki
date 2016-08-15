@@ -54,10 +54,10 @@ This document represents the coverage of the Proxer API.
   - [ ] Get Messages
   - [ ] New Conference
   - [ ] New Conference Group
-  - [ ] Set Report
+  - [x] Set Report
   - [ ] Set Message
-  - [ ] Set Unread
-  - [ ] Set Block
-  - [ ] Set Unblock
-  - [ ] Set Favour
-  - [ ] Set Unfavour
+  - [x] Set Unread
+  - [x] Set Block
+  - [x] Set Unblock
+  - [x] Set Favour
+  - [x] Set Unfavour
